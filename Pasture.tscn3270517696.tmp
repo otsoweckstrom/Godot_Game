@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bhlleo378m7ah"]
+
+[ext_resource type="Script" uid="uid://bsk2jn8q6tvvy" path="res://Pasture.gd" id="1_jaya5"]
+
+[node name="Pasture" type="Node3D"]
+script = ExtResource("1_jaya5")

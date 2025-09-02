@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3 uid="uid://bhlleo378m7ah"]
+
+[ext_resource type="Script" uid="uid://bsk2jn8q6tvvy" path="res://Pasture.gd" id="1_jaya5"]
+
+[node name="Pasture" type="Node3D"]
+script = ExtResource("1_jaya5")
+terrain_size = null
+terrain_subdivisions = null
+hill_height = null
+hill_frequency = null
+grass_color_1 = null
+grass_color_2 = null
+enable_grass_texture = null
+create_fences = null
+fence_height = null
+fence_post_spacing = null
+tree_count = null
+rock_count = null
+flower_patch_count = null
+time_of_day = null
+fog_enabled = null
+wind_strength = null
